@@ -1,0 +1,157 @@
+{
+  "name": "olliE's Bench",
+  "identifier": "com.ollie.bench.source",
+  "subtitle": "Sideload builds for the bench",
+  "description": "Private AltStore Classic source for Instagram + Regram, WhatsApp + Watusi, and Snapchat + Iris.",
+  "iconURL": "https://36go.github.io/bench-altstore/icons/com.ollie.ig457.png",
+  "website": "https://github.com/36go/bench-altstore",
+  "tintColor": "#F54F32",
+  "nsfw": false,
+  "featuredApps": [
+    "com.ollie.ig457",
+    "com.cracked.whatsapp.4317106",
+    "com.iris.cracked.4316845"
+  ],
+  "apps": [
+    {
+      "name": "Instagram + Regram",
+      "bundleIdentifier": "com.ollie.ig457",
+      "developerName": "olliE",
+      "subtitle": "Instagram 457.0.0 with Regram 7.3",
+      "localizedDescription": "Instagram 457.0.0 with Regram 7.3, pre-patched and repackaged. All Regram features and extensions are included.",
+      "iconURL": "https://36go.github.io/bench-altstore/icons/com.ollie.ig457.png",
+      "tintColor": "#E1306C",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "457.0.0",
+          "buildVersion": "1120547232",
+          "date": "2026-12-05",
+          "localizedDescription": "Initial AltStore release.",
+          "downloadURL": "https://github.com/36go/bench-altstore/releases/download/v1.0/Instagram_REGRAM_CRACKED.ipa",
+          "size": 377240868,
+          "minOSVersion": "16.3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Instagram uses this to connect your Apple Music account so you can add music to your content.",
+          "NSBluetoothAlwaysUsageDescription": "This allows your phone to find and connect to the glasses using a Bluetooth connection.",
+          "NSCalendarsUsageDescription": "This will let Instagram sync events to your calendar.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "This will let Instagram sync events to your calendar.",
+          "NSCameraUsageDescription": "Instagram uses your device's camera to do things like help you take photos, record videos and use effects.",
+          "NSContactsUsageDescription": "Instagram will use your contacts to suggest people and things you care about, and offer a better service. Your contacts will be periodically synced and securely stored on Instagram’s servers.",
+          "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Instagram.",
+          "NSFocusStatusUsageDescription": "This allows Instagram to check to see if you’ve been missing notifications from friends. You can always change this later in settings.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to compatible streaming devices on your Wi-Fi network.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSLocationUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSLocationWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSMicrophoneUsageDescription": "Instagram uses your device's microphone to do things like help you record videos and preview audio effects.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
+          "NSPhotoLibraryUsageDescription": "Instagram uses access to your camera roll to do things like help you share photos and videos to Instagram, apply effects and suggest photos and videos to share.",
+          "NSSpeechRecognitionUsageDescription": "Instagram uses speech recognition to turn what you say into text, so you can speak a message instead of typing it.",
+          "NSUserTrackingUsageDescription": "This helps Instagram personalize ads we show you."
+        }
+      }
+    },
+    {
+      "name": "WhatsApp + Watusi",
+      "bundleIdentifier": "com.cracked.whatsapp.4317106",
+      "developerName": "olliE",
+      "subtitle": "WhatsApp 26.46.74 with Watusi 1.1",
+      "localizedDescription": "WhatsApp 26.46.74 with Watusi 1.1. All Watusi features and extensions are included.",
+      "iconURL": "https://36go.github.io/bench-altstore/icons/com.cracked.whatsapp.4317106.png",
+      "tintColor": "#25D366",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "26.46.74",
+          "buildVersion": "1123376913",
+          "date": "2026-12-04",
+          "localizedDescription": "Initial AltStore release.",
+          "downloadURL": "https://github.com/36go/bench-altstore/releases/download/v1.0/WhatsApp_CRACKED_FULL.ipa",
+          "size": 182694700,
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "This lets you connect to supported Bluetooth devices",
+          "NSBluetoothPeripheralUsageDescription": "This lets you connect to supported Bluetooth devices",
+          "NSCalendarsUsageDescription": "‎This lets you create events on your calendar.",
+          "NSCameraUsageDescription": "‎This lets you make video calls, take photos, and record videos.",
+          "NSContactsUsageDescription": "‎Upload your contacts to WhatsApp's servers to help you quickly get in touch with your friends and help us provide a better experience.",
+          "NSFaceIDUsageDescription": "‎Use Face ID to authenticate on WhatsApp.",
+          "NSLocalNetworkUsageDescription": "‎This will let you use WhatsApp to place and receive calls through devices that are on the same Wi-Fi or local access networks.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "‎If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place.",
+          "NSLocationAlwaysUsageDescription": "‎If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. This also lets you send your current location or a nearby place.",
+          "NSLocationUsageDescription": "‎This lets you send your current location or nearby places in chats.",
+          "NSLocationWhenInUseUsageDescription": "‎This lets you send your current location or nearby places in chats.",
+          "NSMicrophoneUsageDescription": "‎This lets you make calls, send voice messages, and record videos with sound.",
+          "NSPhotoLibraryAddUsageDescription": "‎This lets you save photos and videos to your library.",
+          "NSPhotoLibraryUsageDescription": "‎This lets you send photos and videos from your library and save the ones you capture.",
+          "NSRemindersUsageDescription": "‎This lets you set reminders to call your friends back.",
+          "NSSiriUsageDescription": "‎This lets you use Siri to quickly send and read messages and make calls.",
+          "NSSpeechRecognitionUsageDescription": "WhatsApp does on-device recognition for Voice Messages. In this mode, no voice data is sent to Apple despite this alert, which is unexpected. Select \"Don't Allow\" and report to WhatsApp."
+        }
+      }
+    },
+    {
+      "name": "Snapchat + Iris",
+      "bundleIdentifier": "com.iris.cracked.4316845",
+      "developerName": "olliE",
+      "subtitle": "Snapchat 14.17.1 with Iris",
+      "localizedDescription": "Snapchat 14.17.1 with Iris. All Iris features are included.",
+      "iconURL": "https://36go.github.io/bench-altstore/icons/com.iris.cracked.4316845.png",
+      "tintColor": "#FFFC00",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "14.17.1",
+          "buildVersion": "14.17.1.0",
+          "date": "2026-12-04",
+          "localizedDescription": "Initial AltStore release.",
+          "downloadURL": "https://github.com/36go/bench-altstore/releases/download/v1.0/Iris_CRACKED.ipa",
+          "size": 150757338,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "This will allow Snapchat to connect to bluetooth accessories like Spectacles.",
+          "NSBluetoothPeripheralUsageDescription": "Snapchat needs to know about devices connected to your phone to tailor your experience across them.",
+          "NSCameraUsageDescription": "Use your camera to take Snaps, play with Lenses, and more! Some Lenses may use Apple’s TrueDepth camera. See our Privacy Policy for more information.",
+          "NSContactsUsageDescription": "Your contacts will be uploaded to Snapchat's servers so you and others can find friends, and to improve your experience.",
+          "NSFaceIDUsageDescription": "Access to sensitive information",
+          "NSLocalNetworkUsageDescription": "This will allow Snapchat to connect to Wi-Fi enabled accessories like Spectacles.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Choosing 'Always' will allow Snap to receive your location in the background. Location shared with Friends on Snap Map will update in 'real-time'.",
+          "NSLocationWhenInUseUsageDescription": "Snapchat uses this to customize your experience and let you discover filters, stories, and more around you.",
+          "NSMicrophoneUsageDescription": "Use your microphone to record audio for Snaps, video chat, and more.",
+          "NSMotionUsageDescription": "Snapchat records if your device was vertical or horizontal when you take Snaps, use Lenses, read Discover, and watch ads.",
+          "NSPhotoLibraryAddUsageDescription": "Grant photo library access to share camera roll content with friends and personalize your experience on Snapchat.",
+          "NSPhotoLibraryUsageDescription": "Save Snaps you take to your Camera Roll, send photos and videos in Chat, and more.",
+          "NSUserTrackingUsageDescription": "By selecting “Allow,” Snap may reduce the ads you find irrelevant or repetitive over time. See our Privacy Policy for more information about Tracking."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "v1.0 source live",
+      "identifier": "v1.0",
+      "caption": "Instagram + Regram, WhatsApp + Watusi, Snapchat + Iris.",
+      "date": "2026-12-05",
+      "tintColor": "#F54F32",
+      "notify": false
+    }
+  ]
+}
