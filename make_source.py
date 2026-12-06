@@ -18,7 +18,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPT_DIR.parent
 
 DEFAULT_ASSET_BASE = "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main"
-DEFAULT_DOWNLOAD_BASE = "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.1"
+DEFAULT_DOWNLOAD_BASE = "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.3"
 DEFAULT_REPO = "https://github.com/36go/x1e858cf5-altstore"
 
 ORDER = [
@@ -31,37 +31,43 @@ ORDER = [
 # application-identifier and team-identifier are excluded per AltStore docs.
 ENTITLEMENTS = {
     "com.ollie.ig457": ["get-task-allow"],
-    "com.cracked.whatsapp.4317106": [],
+    "com.cracked.whatsapp.4317106": ["get-task-allow"],
     "com.iris.cracked.4316845": [],
 }
 
 APPS = {
     "com.ollie.ig457": {
         "name": "Instagram + Regram",
-        "subtitle": "Instagram 457.0.0 with Regram 7.3",
+        "subtitle": "Instagram 457.0.1 with Regram — IRIS licensed",
         "description": (
-            "Instagram 457.0.0 with Regram 7.3. License gates closed, "
-            "developer credit removed, nested extensions stripped so a "
-            "free Apple ID installs it with a single App ID."
+            "Instagram 457.0.1 with Regram 7.3. IRIS license gate at launch: "
+            "username, password and license key are required before the app "
+            "opens. Vendor license gates closed, developer credit removed, "
+            "nested extensions stripped so a free Apple ID installs it with "
+            "a single App ID."
         ),
         "tintColor": "#E1306C",
     },
     "com.cracked.whatsapp.4317106": {
         "name": "WhatsApp + Watusi",
-        "subtitle": "WhatsApp 26.46.74 with Watusi 1.1",
+        "subtitle": "WhatsApp 26.46.75 with Watusi — IRIS licensed",
         "description": (
-            "WhatsApp 26.46.74 with Watusi 1.1. License and purchase prompts "
-            "closed, developer credit removed, Regram cross-promo disabled, "
-            "extra extensions stripped for a clean sideload."
+            "WhatsApp 26.46.75 with Watusi 1.1. IRIS license gate at launch: "
+            "username, password and license key are required before the app "
+            "opens. Vendor purchase prompts closed, developer credit removed, "
+            "Regram cross-promo disabled, extra extensions stripped for a "
+            "clean sideload."
         ),
         "tintColor": "#25D366",
     },
     "com.iris.cracked.4316845": {
         "name": "Snapchat + Iris",
-        "subtitle": "Snapchat 14.17.1 with Iris",
+        "subtitle": "Snapchat 14.17.2 with Iris — IRIS licensed",
         "description": (
-            "Snapchat 14.17.1 with Iris. "
-            "All Iris features are included."
+            "Snapchat 14.17.2 with Iris. IRIS license gate at launch: "
+            "username, password and license key are required before the app "
+            "opens. Note: Iris's own vendor account/license layer remains "
+            "required for its in-app feature panel."
         ),
         "tintColor": "#FFFC00",
     },
@@ -185,10 +191,11 @@ def main():
     source = {
         "name": args.source_name,
         "identifier": args.source_id,
-        "subtitle": "Private sideload archive",
+        "subtitle": "Public sideload archive — IRIS licensed",
         "description": (
-            "Private AltStore Classic source for Instagram + Regram, "
-            "WhatsApp + Watusi, and Snapchat + Iris."
+            "Public AltStore Classic source for Instagram + Regram, "
+            "WhatsApp + Watusi, and Snapchat + Iris. Every build opens on "
+            "the IRIS license gate."
         ),
         "iconURL": apps[0]["iconURL"] if apps else "",
         "website": args.repo,
@@ -198,16 +205,15 @@ def main():
         "apps": apps,
         "news": [
             {
-                "title": "v1.1 rebuild",
-                "identifier": "v1.1",
+                "title": "v1.3 — IRIS license gate",
+                "identifier": "v1.3",
                 "caption": (
-                    "Instagram install fixed (extensions stripped), "
-                    "license gates closed on Watusi and Regram, "
-                    "branding cleaned."
+                    "Custom IRIS login on all three builds: username, "
+                    "password and license key. Source is public."
                 ),
                 "date": datetime.now(timezone.utc).date().isoformat(),
                 "tintColor": "#F54F32",
-                "notify": False,
+                "notify": True,
             }
         ],
     }

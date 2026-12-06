@@ -1,8 +1,8 @@
 {
   "name": "Anonymous's Bench",
   "identifier": "com.anonymous.bench.source",
-  "subtitle": "Private sideload archive",
-  "description": "Private AltStore Classic source for Instagram + Regram, WhatsApp + Watusi, and Snapchat + Iris.",
+  "subtitle": "Public sideload archive — IRIS licensed",
+  "description": "Public AltStore Classic source for Instagram + Regram, WhatsApp + Watusi, and Snapchat + Iris. Every build opens on the IRIS license gate.",
   "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.ollie.ig457.png",
   "website": "https://github.com/36go/x1e858cf5-altstore",
   "tintColor": "#F54F32",
@@ -17,20 +17,20 @@
       "name": "Instagram + Regram",
       "bundleIdentifier": "com.ollie.ig457",
       "developerName": "Anonymous",
-      "subtitle": "Instagram 457.0.0 with Regram 7.3",
-      "localizedDescription": "Instagram 457.0.0 with Regram 7.3. License gates closed, developer credit removed, nested extensions stripped so a free Apple ID installs it with a single App ID.",
+      "subtitle": "Instagram 457.0.1 with Regram — IRIS licensed",
+      "localizedDescription": "Instagram 457.0.1 with Regram 7.3. IRIS license gate at launch: username, password and license key are required before the app opens. Vendor license gates closed, developer credit removed, nested extensions stripped so a free Apple ID installs it with a single App ID.",
       "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.ollie.ig457.png",
       "tintColor": "#E1306C",
       "category": "social",
       "screenshots": [],
       "versions": [
         {
-          "version": "457.0.0",
+          "version": "457.0.1",
           "buildVersion": "1120547233",
           "date": "2026-12-06",
           "localizedDescription": "Initial AltStore release.",
-          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.1/Instagram_REGRAM_CRACKED.ipa",
-          "size": 326538328,
+          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.3/Instagram_REGRAM_LICENSED.ipa",
+          "size": 326304667,
           "minOSVersion": "16.3"
         }
       ],
@@ -63,25 +63,27 @@
       "name": "WhatsApp + Watusi",
       "bundleIdentifier": "com.cracked.whatsapp.4317106",
       "developerName": "Anonymous",
-      "subtitle": "WhatsApp 26.46.74 with Watusi 1.1",
-      "localizedDescription": "WhatsApp 26.46.74 with Watusi 1.1. License and purchase prompts closed, developer credit removed, Regram cross-promo disabled, extra extensions stripped for a clean sideload.",
+      "subtitle": "WhatsApp 26.46.75 with Watusi — IRIS licensed",
+      "localizedDescription": "WhatsApp 26.46.75 with Watusi 1.1. IRIS license gate at launch: username, password and license key are required before the app opens. Vendor purchase prompts closed, developer credit removed, Regram cross-promo disabled, extra extensions stripped for a clean sideload.",
       "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.cracked.whatsapp.4317106.png",
       "tintColor": "#25D366",
       "category": "social",
       "screenshots": [],
       "versions": [
         {
-          "version": "26.46.74",
+          "version": "26.46.75",
           "buildVersion": "1123376914",
           "date": "2026-12-06",
           "localizedDescription": "Initial AltStore release.",
-          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.1/WhatsApp_CRACKED_FULL.ipa",
-          "size": 178239273,
+          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.3/WhatsApp_LICENSED.ipa",
+          "size": 177962729,
           "minOSVersion": "15.1"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
+        "entitlements": [
+          "get-task-allow"
+        ],
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "This lets you connect to supported Bluetooth devices",
           "NSBluetoothPeripheralUsageDescription": "This lets you connect to supported Bluetooth devices",
@@ -107,20 +109,20 @@
       "name": "Snapchat + Iris",
       "bundleIdentifier": "com.iris.cracked.4316845",
       "developerName": "Anonymous",
-      "subtitle": "Snapchat 14.17.1 with Iris",
-      "localizedDescription": "Snapchat 14.17.1 with Iris. All Iris features are included.",
+      "subtitle": "Snapchat 14.17.2 with Iris — IRIS licensed",
+      "localizedDescription": "Snapchat 14.17.2 with Iris. IRIS license gate at launch: username, password and license key are required before the app opens. Note: Iris's own vendor account/license layer remains required for its in-app feature panel.",
       "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.iris.cracked.4316845.png",
       "tintColor": "#FFFC00",
       "category": "social",
       "screenshots": [],
       "versions": [
         {
-          "version": "14.17.1",
-          "buildVersion": "14.17.1.0",
-          "date": "2026-12-04",
+          "version": "14.17.2",
+          "buildVersion": "14.17.2.0",
+          "date": "2026-12-06",
           "localizedDescription": "Initial AltStore release.",
-          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.1/Iris_CRACKED.ipa",
-          "size": 150757338,
+          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.3/Snapchat_IRIS_LICENSED.ipa",
+          "size": 150446126,
           "minOSVersion": "15.0"
         }
       ],
@@ -146,12 +148,12 @@
   ],
   "news": [
     {
-      "title": "v1.1 rebuild",
-      "identifier": "v1.1",
-      "caption": "Instagram install fixed (extensions stripped), license gates closed on Watusi and Regram, branding cleaned.",
+      "title": "v1.3 — IRIS license gate",
+      "identifier": "v1.3",
+      "caption": "Custom IRIS login on all three builds: username, password and license key. Source is public.",
       "date": "2026-12-06",
       "tintColor": "#F54F32",
-      "notify": false
+      "notify": true
     }
   ]
 }
