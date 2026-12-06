@@ -17,9 +17,9 @@ from pathlib import Path
 SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPT_DIR.parent
 
-DEFAULT_ASSET_BASE = "https://36go.github.io/bench-altstore"
-DEFAULT_DOWNLOAD_BASE = "https://github.com/36go/bench-altstore/releases/download/v1.0"
-DEFAULT_REPO = "https://github.com/36go/bench-altstore"
+DEFAULT_ASSET_BASE = "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main"
+DEFAULT_DOWNLOAD_BASE = "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.1"
+DEFAULT_REPO = "https://github.com/36go/x1e858cf5-altstore"
 
 ORDER = [
     "com.ollie.ig457",
@@ -40,8 +40,9 @@ APPS = {
         "name": "Instagram + Regram",
         "subtitle": "Instagram 457.0.0 with Regram 7.3",
         "description": (
-            "Instagram 457.0.0 with Regram 7.3, pre-patched and repackaged. "
-            "All Regram features and extensions are included."
+            "Instagram 457.0.0 with Regram 7.3. License gates closed, "
+            "developer credit removed, nested extensions stripped so a "
+            "free Apple ID installs it with a single App ID."
         ),
         "tintColor": "#E1306C",
     },
@@ -49,8 +50,9 @@ APPS = {
         "name": "WhatsApp + Watusi",
         "subtitle": "WhatsApp 26.46.74 with Watusi 1.1",
         "description": (
-            "WhatsApp 26.46.74 with Watusi 1.1. "
-            "All Watusi features and extensions are included."
+            "WhatsApp 26.46.74 with Watusi 1.1. License and purchase prompts "
+            "closed, developer credit removed, Regram cross-promo disabled, "
+            "extra extensions stripped for a clean sideload."
         ),
         "tintColor": "#25D366",
     },
@@ -122,8 +124,8 @@ def main():
     parser.add_argument("--asset-base", default=DEFAULT_ASSET_BASE)
     parser.add_argument("--download-base", default=DEFAULT_DOWNLOAD_BASE)
     parser.add_argument("--repo", default=DEFAULT_REPO)
-    parser.add_argument("--source-name", default="olliE's Bench")
-    parser.add_argument("--source-id", default="com.ollie.bench.source")
+    parser.add_argument("--source-name", default="Anonymous's Bench")
+    parser.add_argument("--source-id", default="com.anonymous.bench.source")
     args = parser.parse_args()
 
     icons_dir = args.out_dir / "icons"
@@ -152,7 +154,7 @@ def main():
         app = {
             "name": name,
             "bundleIdentifier": bundle_id,
-            "developerName": "olliE",
+            "developerName": "Anonymous",
             "subtitle": meta.get("subtitle", f"Version {version}"),
             "localizedDescription": meta.get("description", f"{name} {version}."),
             "iconURL": f"{args.asset_base.rstrip('/')}/{icon_rel}",
@@ -183,7 +185,7 @@ def main():
     source = {
         "name": args.source_name,
         "identifier": args.source_id,
-        "subtitle": "Sideload builds for the bench",
+        "subtitle": "Private sideload archive",
         "description": (
             "Private AltStore Classic source for Instagram + Regram, "
             "WhatsApp + Watusi, and Snapchat + Iris."
@@ -196,9 +198,13 @@ def main():
         "apps": apps,
         "news": [
             {
-                "title": "v1.0 source live",
-                "identifier": "v1.0",
-                "caption": "Instagram + Regram, WhatsApp + Watusi, Snapchat + Iris.",
+                "title": "v1.1 rebuild",
+                "identifier": "v1.1",
+                "caption": (
+                    "Instagram install fixed (extensions stripped), "
+                    "license gates closed on Watusi and Regram, "
+                    "branding cleaned."
+                ),
                 "date": datetime.now(timezone.utc).date().isoformat(),
                 "tintColor": "#F54F32",
                 "notify": False,

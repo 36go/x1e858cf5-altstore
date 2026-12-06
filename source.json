@@ -1,9 +1,9 @@
 {
-  "name": "olliE's Bench",
-  "identifier": "com.ollie.bench.source",
-  "subtitle": "Sideload builds for the bench",
+  "name": "Anonymous's Bench",
+  "identifier": "com.anonymous.bench.source",
+  "subtitle": "Private sideload archive",
   "description": "Private AltStore Classic source for Instagram + Regram, WhatsApp + Watusi, and Snapchat + Iris.",
-  "iconURL": "https://36go.github.io/x1e858cf5-altstore/icons/com.ollie.ig457.png",
+  "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.ollie.ig457.png",
   "website": "https://github.com/36go/x1e858cf5-altstore",
   "tintColor": "#F54F32",
   "nsfw": false,
@@ -16,21 +16,21 @@
     {
       "name": "Instagram + Regram",
       "bundleIdentifier": "com.ollie.ig457",
-      "developerName": "olliE",
+      "developerName": "Anonymous",
       "subtitle": "Instagram 457.0.0 with Regram 7.3",
-      "localizedDescription": "Instagram 457.0.0 with Regram 7.3, pre-patched and repackaged. All Regram features and extensions are included.",
-      "iconURL": "https://36go.github.io/x1e858cf5-altstore/icons/com.ollie.ig457.png",
+      "localizedDescription": "Instagram 457.0.0 with Regram 7.3. License gates closed, developer credit removed, nested extensions stripped so a free Apple ID installs it with a single App ID.",
+      "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.ollie.ig457.png",
       "tintColor": "#E1306C",
       "category": "social",
       "screenshots": [],
       "versions": [
         {
           "version": "457.0.0",
-          "buildVersion": "1120547232",
-          "date": "2026-12-05",
+          "buildVersion": "1120547233",
+          "date": "2026-12-06",
           "localizedDescription": "Initial AltStore release.",
-          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.0/Instagram_REGRAM_CRACKED.ipa",
-          "size": 377240868,
+          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.1/Instagram_REGRAM_CRACKED.ipa",
+          "size": 326538328,
           "minOSVersion": "16.3"
         }
       ],
@@ -62,21 +62,21 @@
     {
       "name": "WhatsApp + Watusi",
       "bundleIdentifier": "com.cracked.whatsapp.4317106",
-      "developerName": "olliE",
+      "developerName": "Anonymous",
       "subtitle": "WhatsApp 26.46.74 with Watusi 1.1",
-      "localizedDescription": "WhatsApp 26.46.74 with Watusi 1.1. All Watusi features and extensions are included.",
-      "iconURL": "https://36go.github.io/x1e858cf5-altstore/icons/com.cracked.whatsapp.4317106.png",
+      "localizedDescription": "WhatsApp 26.46.74 with Watusi 1.1. License and purchase prompts closed, developer credit removed, Regram cross-promo disabled, extra extensions stripped for a clean sideload.",
+      "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.cracked.whatsapp.4317106.png",
       "tintColor": "#25D366",
       "category": "social",
       "screenshots": [],
       "versions": [
         {
           "version": "26.46.74",
-          "buildVersion": "1123376913",
-          "date": "2026-12-04",
+          "buildVersion": "1123376914",
+          "date": "2026-12-06",
           "localizedDescription": "Initial AltStore release.",
-          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.0/WhatsApp_CRACKED_FULL.ipa",
-          "size": 182694700,
+          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.1/WhatsApp_CRACKED_FULL.ipa",
+          "size": 178239273,
           "minOSVersion": "15.1"
         }
       ],
@@ -106,10 +106,10 @@
     {
       "name": "Snapchat + Iris",
       "bundleIdentifier": "com.iris.cracked.4316845",
-      "developerName": "olliE",
+      "developerName": "Anonymous",
       "subtitle": "Snapchat 14.17.1 with Iris",
       "localizedDescription": "Snapchat 14.17.1 with Iris. All Iris features are included.",
-      "iconURL": "https://36go.github.io/x1e858cf5-altstore/icons/com.iris.cracked.4316845.png",
+      "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.iris.cracked.4316845.png",
       "tintColor": "#FFFC00",
       "category": "social",
       "screenshots": [],
@@ -119,7 +119,7 @@
           "buildVersion": "14.17.1.0",
           "date": "2026-12-04",
           "localizedDescription": "Initial AltStore release.",
-          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.0/Iris_CRACKED.ipa",
+          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.1/Iris_CRACKED.ipa",
           "size": 150757338,
           "minOSVersion": "15.0"
         }
@@ -146,10 +146,10 @@
   ],
   "news": [
     {
-      "title": "v1.0 source live",
-      "identifier": "v1.0",
-      "caption": "Instagram + Regram, WhatsApp + Watusi, Snapchat + Iris.",
-      "date": "2026-12-05",
+      "title": "v1.1 rebuild",
+      "identifier": "v1.1",
+      "caption": "Instagram install fixed (extensions stripped), license gates closed on Watusi and Regram, branding cleaned.",
+      "date": "2026-12-06",
       "tintColor": "#F54F32",
       "notify": false
     }
