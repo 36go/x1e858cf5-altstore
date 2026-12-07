@@ -18,7 +18,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPT_DIR.parent
 
 DEFAULT_ASSET_BASE = "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main"
-DEFAULT_DOWNLOAD_BASE = "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.3"
+DEFAULT_DOWNLOAD_BASE = "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.4"
 DEFAULT_REPO = "https://github.com/36go/x1e858cf5-altstore"
 
 ORDER = [
@@ -38,9 +38,9 @@ ENTITLEMENTS = {
 APPS = {
     "com.ollie.ig457": {
         "name": "Instagram + Regram",
-        "subtitle": "Instagram 457.0.1 with Regram — IRIS licensed",
+        "subtitle": "Instagram 457.0.1 with Regram — L Store licensed",
         "description": (
-            "Instagram 457.0.1 with Regram 7.3. IRIS license gate at launch: "
+            "Instagram 457.0.1 with Regram 7.3. L Store activation at launch: "
             "username, password and license key are required before the app "
             "opens. Vendor license gates closed, developer credit removed, "
             "nested extensions stripped so a free Apple ID installs it with "
@@ -50,9 +50,9 @@ APPS = {
     },
     "com.cracked.whatsapp.4317106": {
         "name": "WhatsApp + Watusi",
-        "subtitle": "WhatsApp 26.46.75 with Watusi — IRIS licensed",
+        "subtitle": "WhatsApp 26.46.75 with Watusi — L Store licensed",
         "description": (
-            "WhatsApp 26.46.75 with Watusi 1.1. IRIS license gate at launch: "
+            "WhatsApp 26.46.75 with Watusi 1.1. L Store activation at launch: "
             "username, password and license key are required before the app "
             "opens. Vendor purchase prompts closed, developer credit removed, "
             "Regram cross-promo disabled, extra extensions stripped for a "
@@ -62,9 +62,9 @@ APPS = {
     },
     "com.iris.cracked.4316845": {
         "name": "Snapchat + Iris",
-        "subtitle": "Snapchat 14.17.2 with Iris — IRIS licensed",
+        "subtitle": "Snapchat 14.17.2 with Iris — L Store licensed",
         "description": (
-            "Snapchat 14.17.2 with Iris. IRIS license gate at launch: "
+            "Snapchat 14.17.2 with Iris. L Store activation at launch: "
             "username, password and license key are required before the app "
             "opens. Note: Iris's own vendor account/license layer remains "
             "required for its in-app feature panel."
@@ -138,7 +138,7 @@ def main():
     icons_dir.mkdir(parents=True, exist_ok=True)
 
     apps = []
-    for ipa in sorted(args.ipa_dir.glob("*.ipa")):
+    for ipa in sorted(args.ipa_dir.glob("*_LICENSED.ipa")):
         with zipfile.ZipFile(ipa) as zf:
             app_dir, info = app_info(zf)
             bundle_id = info["CFBundleIdentifier"]
@@ -191,11 +191,11 @@ def main():
     source = {
         "name": args.source_name,
         "identifier": args.source_id,
-        "subtitle": "Public sideload archive — IRIS licensed",
+        "subtitle": "Public sideload archive — L Store licensed",
         "description": (
             "Public AltStore Classic source for Instagram + Regram, "
             "WhatsApp + Watusi, and Snapchat + Iris. Every build opens on "
-            "the IRIS license gate."
+            "the L Store activation gate."
         ),
         "iconURL": apps[0]["iconURL"] if apps else "",
         "website": args.repo,
@@ -205,11 +205,12 @@ def main():
         "apps": apps,
         "news": [
             {
-                "title": "v1.3 — IRIS license gate",
-                "identifier": "v1.3",
+                "title": "v1.4 — L Store activation",
+                "identifier": "v1.4",
                 "caption": (
-                    "Custom IRIS login on all three builds: username, "
-                    "password and license key. Source is public."
+                    "All three builds now activate through L Store: "
+                    "username, password and license key, validated live "
+                    "against the licensing server."
                 ),
                 "date": datetime.now(timezone.utc).date().isoformat(),
                 "tintColor": "#F54F32",

@@ -1,8 +1,8 @@
 {
   "name": "Anonymous's Bench",
   "identifier": "com.anonymous.bench.source",
-  "subtitle": "Public sideload archive — IRIS licensed",
-  "description": "Public AltStore Classic source for Instagram + Regram, WhatsApp + Watusi, and Snapchat + Iris. Every build opens on the IRIS license gate.",
+  "subtitle": "Public sideload archive — L Store licensed",
+  "description": "Public AltStore Classic source for Instagram + Regram, WhatsApp + Watusi, and Snapchat + Iris. Every build opens on the L Store activation gate.",
   "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.ollie.ig457.png",
   "website": "https://github.com/36go/x1e858cf5-altstore",
   "tintColor": "#F54F32",
@@ -17,8 +17,8 @@
       "name": "Instagram + Regram",
       "bundleIdentifier": "com.ollie.ig457",
       "developerName": "Anonymous",
-      "subtitle": "Instagram 457.0.1 with Regram — IRIS licensed",
-      "localizedDescription": "Instagram 457.0.1 with Regram 7.3. IRIS license gate at launch: username, password and license key are required before the app opens. Vendor license gates closed, developer credit removed, nested extensions stripped so a free Apple ID installs it with a single App ID.",
+      "subtitle": "Instagram 457.0.1 with Regram — L Store licensed",
+      "localizedDescription": "Instagram 457.0.1 with Regram 7.3. L Store activation at launch: username, password and license key are required before the app opens. Vendor license gates closed, developer credit removed, nested extensions stripped so a free Apple ID installs it with a single App ID.",
       "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.ollie.ig457.png",
       "tintColor": "#E1306C",
       "category": "social",
@@ -27,10 +27,10 @@
         {
           "version": "457.0.1",
           "buildVersion": "1120547233",
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "localizedDescription": "Initial AltStore release.",
-          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.3/Instagram_REGRAM_LICENSED.ipa",
-          "size": 326304667,
+          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.4/Instagram_REGRAM_LICENSED.ipa",
+          "size": 326308173,
           "minOSVersion": "16.3"
         }
       ],
@@ -63,8 +63,8 @@
       "name": "WhatsApp + Watusi",
       "bundleIdentifier": "com.cracked.whatsapp.4317106",
       "developerName": "Anonymous",
-      "subtitle": "WhatsApp 26.46.75 with Watusi — IRIS licensed",
-      "localizedDescription": "WhatsApp 26.46.75 with Watusi 1.1. IRIS license gate at launch: username, password and license key are required before the app opens. Vendor purchase prompts closed, developer credit removed, Regram cross-promo disabled, extra extensions stripped for a clean sideload.",
+      "subtitle": "WhatsApp 26.46.75 with Watusi — L Store licensed",
+      "localizedDescription": "WhatsApp 26.46.75 with Watusi 1.1. L Store activation at launch: username, password and license key are required before the app opens. Vendor purchase prompts closed, developer credit removed, Regram cross-promo disabled, extra extensions stripped for a clean sideload.",
       "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.cracked.whatsapp.4317106.png",
       "tintColor": "#25D366",
       "category": "social",
@@ -73,10 +73,10 @@
         {
           "version": "26.46.75",
           "buildVersion": "1123376914",
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "localizedDescription": "Initial AltStore release.",
-          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.3/WhatsApp_LICENSED.ipa",
-          "size": 177962729,
+          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.4/WhatsApp_LICENSED.ipa",
+          "size": 177966205,
           "minOSVersion": "15.1"
         }
       ],
@@ -109,8 +109,8 @@
       "name": "Snapchat + Iris",
       "bundleIdentifier": "com.iris.cracked.4316845",
       "developerName": "Anonymous",
-      "subtitle": "Snapchat 14.17.2 with Iris — IRIS licensed",
-      "localizedDescription": "Snapchat 14.17.2 with Iris. IRIS license gate at launch: username, password and license key are required before the app opens. Note: Iris's own vendor account/license layer remains required for its in-app feature panel.",
+      "subtitle": "Snapchat 14.17.2 with Iris — L Store licensed",
+      "localizedDescription": "Snapchat 14.17.2 with Iris. L Store activation at launch: username, password and license key are required before the app opens. Note: Iris's own vendor account/license layer remains required for its in-app feature panel.",
       "iconURL": "https://raw.githubusercontent.com/36go/x1e858cf5-altstore/main/icons/com.iris.cracked.4316845.png",
       "tintColor": "#FFFC00",
       "category": "social",
@@ -119,10 +119,10 @@
         {
           "version": "14.17.2",
           "buildVersion": "14.17.2.0",
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "localizedDescription": "Initial AltStore release.",
-          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.3/Snapchat_IRIS_LICENSED.ipa",
-          "size": 150446126,
+          "downloadURL": "https://github.com/36go/x1e858cf5-altstore/releases/download/v1.4/Snapchat_IRIS_LICENSED.ipa",
+          "size": 150449604,
           "minOSVersion": "15.0"
         }
       ],
@@ -148,10 +148,10 @@
   ],
   "news": [
     {
-      "title": "v1.3 — IRIS license gate",
-      "identifier": "v1.3",
-      "caption": "Custom IRIS login on all three builds: username, password and license key. Source is public.",
-      "date": "2026-12-06",
+      "title": "v1.4 — L Store activation",
+      "identifier": "v1.4",
+      "caption": "All three builds now activate through L Store: username, password and license key, validated live against the licensing server.",
+      "date": "2026-12-07",
       "tintColor": "#F54F32",
       "notify": true
     }
